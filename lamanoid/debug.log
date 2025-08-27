@@ -1,0 +1,19 @@
+Watching for file changes with StatReloader
+Received query: привет!
+Sending request to Ollama: привет!...
+Ollama response time: 5.00s
+Ollama response: Привет! Рад видеть тебя! Как дела?...
+Generated response: Привет! Рад видеть тебя! Как дела?...
+"POST /?csrfmiddlewaretoken=k9R6A6yEG89zxzCACKihnsXjcEQHK4zmyoxMzdOFz3RVxqDBYR2JCYbSqzD4F1d7&query=%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82 HTTP/1.1" 200 180
+Received query: у меня все хорошо. подскажи, какой язык программирования лучше всего учить?
+Sending request to Ollama: у меня все хорошо. подскажи, какой язык программир...
+Ollama response time: 79.01s
+Ollama response: Благодарю за позитивное начало!
+
+Выбор языка программирования для изучения зависит от многих факторо...
+Generated response: Благодарю за позитивное начало!
+
+Выбор языка программирования для изучения зависит от многих факторо...
+"POST /?csrfmiddlewaretoken=k9R6A6yEG89zxzCACKihnsXjcEQHK4zmyoxMzdOFz3RVxqDBYR2JCYbSqzD4F1d7&query=%D0%BF%D1%80%D0%B8%D0%B2%D0%B5%D1%82 HTTP/1.1" 200 5009
+C:\Users\iidone\Desktop\lamanoid\lamanoid\main\models.py changed, reloading.
+Watching for file changes with StatReloader
